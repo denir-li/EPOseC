@@ -1,0 +1,35 @@
+# 真正的 Palm OS ROM 用這個腳本：走完校準，開主畫面、行事曆、計算機
+# For a real Palm OS ROM: calibrate, then launcher, Date Book and Calculator.
+#   build/eposec PalmVx353.rom tests/palmos353.txt 2048
+run 15000
+tap 10 10
+run 1000
+tap 149 149
+run 1000
+tap 80 60
+run 3000
+shot build/p1.pgm
+tap 14 175
+run 3000
+shot build/p2.pgm
+key hard1
+run 150
+keyup
+run 2500
+tap 90 50
+run 500
+stroke 45 215 60 170 75 215
+stroke 60 170 60 215
+stroke 45 172 45 215 75 215
+stroke 45 215 45 170 75 215 75 170
+run 1000
+shot build/p3.pgm
+tap 147 175
+run 2500
+tap 47 74
+tap 146 135
+tap 80 109
+tap 113 144
+run 500
+shot build/p4.pgm
+hash

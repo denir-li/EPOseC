@@ -1,0 +1,28 @@
+run 300
+shot build/t1.pgm
+hash
+key hard1
+run 60
+keyup
+run 60
+key up
+run 60
+keyup
+run 60
+palm 20 110
+run 60
+palm 60 150
+run 60
+palm 100 110
+run 60
+palm 140 145
+run 60
+penup
+run 1500
+shot build/t2.pgm
+hash
+mem 400
+layout revo
+shot build/t3.pgm
+layout osaris
+shot build/t4.pgm

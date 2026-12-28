@@ -1,0 +1,149 @@
+run 15000
+tap 10 10
+run 1000
+tap 149 149
+run 1000
+tap 80 60
+run 3000
+tap 96 27
+run 1500
+hash
+tap 68 33
+run 1500
+hash
+tap 33 115
+run 1500
+hash
+stroke 45 215 60 170 75 215
+run 1000
+hash
+key up
+run 150
+keyup
+run 1500
+hash
+key hard2
+run 150
+keyup
+run 1500
+hash
+key hard2
+run 150
+keyup
+run 1500
+hash
+stroke 45 215 60 170 75 215
+run 1000
+hash
+key hard4
+run 150
+keyup
+run 1500
+hash
+key hard1
+run 150
+keyup
+run 1500
+hash
+key up
+run 150
+keyup
+run 1500
+hash
+stroke 45 215 60 170 75 215
+run 1000
+hash
+key hard1
+run 150
+keyup
+run 1500
+hash
+key hard2
+run 150
+keyup
+run 1500
+hash
+tap 47 62
+run 1500
+hash
+tap 147 175
+run 1500
+hash
+stroke 45 215 60 170 75 215
+run 1000
+hash
+tap 57 66
+run 1500
+hash
+tap 55 118
+run 1500
+hash
+tap 14 205
+run 1500
+hash
+stroke 45 215 60 170 75 215
+run 1000
+hash
+tap 72 36
+run 1500
+hash
+tap 14 175
+run 1500
+hash
+tap 91 36
+run 1500
+hash
+tap 14 205
+run 1500
+hash
+stroke 45 215 60 170 75 215
+run 1000
+hash
+tap 147 205
+run 1500
+hash
+stroke 45 215 60 170 75 215
+run 1000
+hash
+key hard3
+run 150
+keyup
+run 1500
+hash
+tap 10 111
+run 1500
+hash
+tap 9 127
+run 1500
+hash
+tap 14 175
+run 1500
+hash
+stroke 45 215 60 170 75 215
+run 1000
+hash
+tap 55 50
+run 1500
+hash
+tap 123 108
+run 1500
+hash
+stroke 45 215 60 170 75 215
+run 1000
+hash
+tap 69 138
+run 1500
+hash
+key down
+run 150
+keyup
+run 1500
+hash
+tap 99 95
+run 1500
+hash
+key hard1
+run 150
+keyup
+run 1500
+hash

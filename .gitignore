@@ -1,0 +1,13 @@
+build/
+__pycache__/
+# 有版權或含個人資料，不可上傳 / copyrighted or personal, never commit
+*.[Rr][Oo][Mm]
+*.[Pp][Rr][Cc]
+*.[Pp][Dd][Bb]
+*.[Pp][Qq][Aa]
+PALM.RAM
+PALM.OLD
+PALM.BAK
+PALM.NEW
+PALM.DBS
+EPOSEC.INI
